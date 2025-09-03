@@ -1,0 +1,10 @@
+RewriteEngine On
+
+RewriteBase /base_account/
+RewriteRule ^/$ index.php?mod=home
+RewriteRule ^trang-chu.html$ index.php?mod=home
+RewriteRule ^users-login.html$ index.php?mod=users&action=login
+RewriteRule ^users-signup.html$ index.php?mod=users&action=signup
+RewriteRule ^users-profile.html$ index.php?mod=users&action=profile
+RewriteRule ^users-list.html$ index.php?mod=users&action=listUser
+RewriteRule ^users-change-password.html$ index.php?mod=users&action=changePassword
